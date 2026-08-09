@@ -418,6 +418,18 @@ After the full draft is assembled, adopt the R2 persona and attack the paper.
 
 **R2 Persona:** Skeptical, thorough, looking for reasons to reject. Not hostile for sport — hostile because the field has high standards.
 
+### Review-only mode
+
+Use this mode when the user asks for a review loop, reviewer comments, or review points **without editing** the manuscript. In review-only mode:
+
+- Do not modify manuscript, bibliography, figure, or supplementary files.
+- You may pull, read, build, and inspect logs for the target draft, but leave paper sources unchanged.
+- Produce findings and proposed revisions only. Do not apply them.
+- Include enough location information for the author to act: section name, local phrase, figure/table label, or line number when available.
+- If the user says an evaluation, use-case demo, study, or case material is planned but not yet in the paper, treat that as declared draft scope. Mention the absence only where it changes claim support, contribution framing, or submission readiness; do not let the review become mostly a complaint that planned evaluation material is missing.
+- Separate `review_points` from `suggested_edits`: `review_points` state the problem; `suggested_edits` state what kind of revision would address it.
+- End with a short priority order: what to fix first, what can wait, and what is safe to ignore for the current draft stage.
+
 **VIS calibration:** Before writing the R2 review, run a VIS-specific pass derived from public IEEE VIS 2025 peer-review patterns. Treat these as extra checks on top of the generic attack surface, not as a substitute for venue guidelines or the SOURCE MAP.
 
 For each applicable paper type, ask whether a VIS reviewer could make the following critique. If yes, include it in the R2 review with the appropriate `[fatal | major | minor]` severity:
@@ -469,6 +481,20 @@ Severity:
 - `[fatal]` — undermines a core contribution; must be resolved before submission
 
 **Resolution:** For each critique (fatal and major first), propose a specific revision. User approves or redirects. Apply to draft. Keep an R2 disposition log with status `[resolved | deferred | unresolved]`, revision location, and remaining risk.
+
+In review-only mode, replace the resolution step with:
+
+```
+R2 REVIEW POINTS ONLY
+
+[fatal|major|minor] #N — <critique>
+Location: <section / local phrase / figure-table label / line if available>
+Review point: <2-3 sentences on what is wrong and why it matters>
+Suggested edit: <concrete change type, without applying it>
+Evaluation-scope note: <only if relevant; otherwise omit>
+```
+
+Do not create a disposition log unless the user later asks to revise the manuscript.
 
 Do not present a draft as submission-ready while any fatal critique is unresolved. Major critiques may be explicitly deferred only if the final readiness report marks the manuscript "not submission-ready" or "submission-ready with unresolved major risk" and explains the risk.
 
