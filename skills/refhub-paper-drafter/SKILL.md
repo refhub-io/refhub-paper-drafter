@@ -426,7 +426,6 @@ Use this mode when the user asks for a review loop, reviewer comments, or review
 - You may pull, read, build, and inspect logs for the target draft, but leave paper sources unchanged.
 - Produce findings and proposed revisions only. Do not apply them.
 - Include enough location information for the author to act: section name, local phrase, figure/table label, or line number when available.
-- If the user declares that a section, evidence source, study, evaluation, demo, case material, figure, or supplemental package is intentionally planned for a later drafting pass, treat that as draft-scope context. Mention the absence only where it changes claim support, contribution framing, or submission readiness; keep the review focused on problems visible in the current draft rather than repeatedly criticizing known omissions.
 - Separate `review_points` from `suggested_edits`: `review_points` state the problem; `suggested_edits` state what kind of revision would address it.
 - End with a short priority order: what to fix first, what can wait, and what is safe to ignore for the current draft stage.
 
