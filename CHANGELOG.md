@@ -6,6 +6,25 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this
 project uses [Semantic Versioning](https://semver.org/). History prior to
 1.3.0 was not tracked in this file.
 
+## [1.3.2] - 2026-08-09
+
+### Added
+- Added review-only R2 loop mode for reviewer comments and review points
+  without modifying manuscript, bibliography, figure, or supplementary files.
+
+### Changed
+- Tightened review-only guidance so declared future evaluation/demo/study
+  scope is treated as context without hiding claim-support or submission
+  readiness risks.
+
+## [1.3.1] - 2026-07-27
+
+### Added
+- Added VIS-calibrated review-loop checks for contribution fit, positioning,
+  data/task abstraction, visual encoding rationale, evaluation match,
+  evidence strength, reproducibility, figure sufficiency, limitations, and
+  presentation clarity.
+
 ## [1.3.0] - 2026-07-08
 
 ### Added
