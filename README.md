@@ -30,7 +30,7 @@ agent skill for drafting hci and visualization research papers from a refhub vau
 
 must be installed and authenticated before use. this skill does not configure them.
 
-minimum RefHub API scopes: `vaults:read`; add `vaults:export` if using `refhub export`.
+minimum refhub API scopes: `vaults:read`; add `vaults:export` if using `refhub export`.
 
 ---
 
@@ -117,9 +117,9 @@ interaction cost generally increases as hierarchies become more complex
 
 every sentence in the draft must trace to a source_map entry. gaps surface as `[NEEDS SOURCE: <claim>]` — the agent never fills them silently.
 
-citation keys use RefHub item `bibtex_key` first, then a stable sanitized item ID fallback. the final `.bib` export must use the same keys referenced by `\cite{}`.
+citation keys use refhub item `bibtex_key` first, then a stable sanitized item ID fallback. the final `.bib` export must use the same keys referenced by `\cite{}`.
 
-phase 1 uses the real RefHub CLI flow:
+phase 1 uses the real refhub CLI flow:
 
 ```bash
 refhub vaults list
@@ -167,4 +167,4 @@ limitations            → specific • scope vs validity • each implies an op
 
 ## // license
 
-`gpl`
+[gplv3](LICENSE.md)
