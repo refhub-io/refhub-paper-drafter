@@ -1,6 +1,6 @@
 {
   "name": "refhub-paper-drafter",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "description": "Draft HCI and visualization research papers from scattered notes and a refhub vault",
   "private": true,
   "license": "GPL-3.0-only",

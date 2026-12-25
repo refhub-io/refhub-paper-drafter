@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this
 project uses [Semantic Versioning](https://semver.org/). History prior to
 1.3.0 was not tracked in this file.
 
+## [3.1.1] - 2026-12-25
+
+### Changed
+- README: `/refhub paper <request>` (from `refhub-skill` 3.2.0) runs this skill in every harness (`$refhub paper …` in Codex); the Pi section said `/refhub draft …`.
+
 ## [3.1.0] - 2026-12-25
 
 ### Added

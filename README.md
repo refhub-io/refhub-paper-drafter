@@ -36,6 +36,8 @@ minimum refhub API scopes: `vaults:read`; add `vaults:export` if using `refhub e
 
 ## // install
 
+**one command, every harness:** with [`refhub-skill`](https://github.com/refhub-io/refhub-skill) 3.2.0 or later installed alongside, `/refhub paper <what to draft or review>` runs this skill in claude code, pi, gemini cli and opencode, and `$refhub paper …` in codex. this skill's own command (`/refhub-paper-drafter`) keeps working.
+
 ### claude code
 
 ```bash
@@ -95,7 +97,7 @@ manifest: `.codex-plugin/plugin.json` — instructions: `AGENTS.md`
 pi install git:github.com/refhub-io/refhub-paper-drafter
 ```
 
-add `-l` to install it for the current project only. invoke with `/refhub-paper-drafter <what to draft or review>`, or `/skill:refhub-paper-drafter`. with [`refhub-skill`](https://github.com/refhub-io/refhub-skill) installed too, `/refhub draft …` hands paper requests to this skill.
+add `-l` to install it for the current project only. invoke with `/refhub-paper-drafter <what to draft or review>`, or `/skill:refhub-paper-drafter`. with [`refhub-skill`](https://github.com/refhub-io/refhub-skill) installed too, `/refhub paper …` runs this skill.
 
 manifest: `package.json` (pi package, from git, no npm needed)
 
