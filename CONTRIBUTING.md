@@ -50,6 +50,7 @@ For packaging changes, validate manifests and paths:
 ```sh
 python -m json.tool .codex-plugin/plugin.json >/dev/null
 python -m json.tool .agents/plugins/marketplace.json >/dev/null
+node --test scripts/   # Pi package, matching versions, AGENTS.md = SKILL.md workflow (Node 20+, no install)
 ```
 
 If a change mentions RefHub API or CLI behavior, verify it against `refhub-skill`, `refhub-cli`, or backend docs before merging.

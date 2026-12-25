@@ -6,6 +6,20 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this
 project uses [Semantic Versioning](https://semver.org/). History prior to
 1.3.0 was not tracked in this file.
 
+## [3.1.0] - 2026-12-25
+
+### Added
+- **Pi support.** `pi install git:github.com/refhub-io/refhub-paper-drafter` installs the skill in [Pi](https://pi.dev), from git, without an npm package: `package.json` declares a Pi package that loads `skills/` and `prompts/`.
+- **`/refhub-paper-drafter <request>` in Pi** (`prompts/refhub-paper-drafter.md`), the same command as in Claude Code.
+- **"Running in Pi"** in `SKILL.md` and `AGENTS.md`: the workflow is unchanged in Pi for a full draft and for review-only mode; questions go in the chat, the R2 reviewer needs no subagent, and the CFP check uses curl.
+- `scripts/pi-package.test.mjs` (`node --test scripts/`): the Pi manifest and prompt, matching versions across manifests, `AGENTS.md` matching `SKILL.md` from "Operating RefHub" on, and no harness-only tool in the workflow.
+
+### Changed
+- The optional CFP page check in Phase 2h names no Claude Code tool: it uses the agent's web tool, or `curl -sL` where there is none.
+
+### Fixed
+- `CLAUDE.md` called `refhub-skill` a requirement; it is an optional companion, as `SKILL.md` and `AGENTS.md` say (this skill only reads from RefHub).
+
 ## [3.0.0] - 2026-12-19
 
 ### Changed
