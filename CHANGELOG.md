@@ -9,7 +9,8 @@ project uses [Semantic Versioning](https://semver.org/). History prior to
 ## [3.1.1] - 2026-12-25
 
 ### Changed
-- README: `/refhub paper <request>` (from `refhub-skill` 3.2.0) runs this skill in every harness (`$refhub paper …` in Codex); the Pi section said `/refhub draft …`.
+- README: `/refhub paper <request>` (from `refhub-skill` 3.2.0) runs this skill in Claude Code, Pi and OpenCode (`$refhub paper …` in Codex); the Pi section said `/refhub draft …`.
+- README install lists Claude Code, Codex, Pi and a new OpenCode section; everything else (Cursor, Windsurf, Copilot, Gemini, …) is under one "other harnesses" section pointing to `SKILL.md` and `AGENTS.md`, with an invitation to open a pull request. `scripts/pi-package.test.mjs` checks that list.
 
 ## [3.1.0] - 2026-12-25
 

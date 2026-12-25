@@ -56,3 +56,11 @@ test('AGENTS.md carries the same workflow as SKILL.md, from Operating RefHub on'
 test('CLAUDE.md does not call refhub-skill a requirement (it is an optional companion)', () => {
   assert.doesNotMatch(read('CLAUDE.md'), /Requires:.*refhub-skill/);
 });
+
+test('the README lists Claude Code, Codex, Pi and OpenCode, and every other harness under one generic section', () => {
+  const readme = read('README.md');
+  const install = readme.slice(readme.indexOf('## // install'), readme.indexOf('## // grounding'));
+  const harnesses = [...install.matchAll(/^### (.+)$/gm)].map((m) => m[1]);
+  assert.deepEqual(harnesses, ['claude code', 'codex', 'pi', 'opencode', 'other harnesses']);
+  assert.match(install, /open a pull request/);
+});

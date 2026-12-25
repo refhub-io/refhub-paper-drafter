@@ -36,7 +36,7 @@ minimum refhub API scopes: `vaults:read`; add `vaults:export` if using `refhub e
 
 ## // install
 
-**one command, every harness:** with [`refhub-skill`](https://github.com/refhub-io/refhub-skill) 3.2.0 or later installed alongside, `/refhub paper <what to draft or review>` runs this skill in claude code, pi, gemini cli and opencode, and `$refhub paper …` in codex. this skill's own command (`/refhub-paper-drafter`) keeps working.
+**one command, every harness:** with [`refhub-skill`](https://github.com/refhub-io/refhub-skill) 3.2.0 or later installed alongside, `/refhub paper <what to draft or review>` runs this skill in claude code, pi and opencode, and `$refhub paper …` in codex. this skill's own command (`/refhub-paper-drafter`) keeps working.
 
 ### claude code
 
@@ -103,19 +103,29 @@ manifest: `package.json` (pi package, from git, no npm needed)
 
 ---
 
-### copilot cli / gemini cli
+### opencode
 
 ```bash
-cp -r skills/refhub-paper-drafter ~/.agents/skills/
+mkdir -p ~/.config/opencode/skills
+git clone https://github.com/refhub-io/refhub-paper-drafter /tmp/refhub-paper-drafter
+cp -r /tmp/refhub-paper-drafter/skills/refhub-paper-drafter ~/.config/opencode/skills/
 ```
+
+restart opencode. with refhub-skill's `/refhub` command installed (see its readme), `/refhub paper <what to draft or review>` runs this skill; opencode also picks it up when you ask to draft a paper, or `@refhub-paper-drafter` loads it.
 
 ---
 
-### any harness (manual)
+### other harnesses
 
-```markdown
-@path/to/refhub-paper-drafter/skills/refhub-paper-drafter/SKILL.md
-```
+anything else (cursor, windsurf, copilot, gemini, …) gets the generic setup, which should work in any agent that reads instructions or [agent skills](https://agentskills.io):
+
+- `skills/refhub-paper-drafter/SKILL.md`: copy the folder into your agent's skills folder if it reads agent skills (many also read `~/.agents/skills/`):
+  ```bash
+  cp -r skills/refhub-paper-drafter ~/.agents/skills/
+  ```
+- `AGENTS.md`: the same instructions as plain text; copy it to your project root, or point your agent at it (e.g. `@path/to/refhub-paper-drafter/AGENTS.md`).
+
+using a harness you'd like supported properly, with its own install and command? open a pull request.
 
 ---
 
