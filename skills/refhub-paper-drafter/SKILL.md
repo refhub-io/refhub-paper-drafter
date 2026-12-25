@@ -78,6 +78,16 @@ For the full read/write RefHub surface beyond what this skill needs — adding i
 
 ---
 
+### Running in Pi
+
+The workflow is the same in [Pi](https://pi.dev) as in any other agent, for a full draft and for review-only mode. Install with `pi install git:github.com/refhub-io/refhub-paper-drafter`, then run `/refhub-paper-drafter <what to draft or review>` (or `/skill:refhub-paper-drafter`). Pi's core tools are read, write, edit and bash, so:
+
+- RefHub goes through the `refhub` CLI or curl, through bash, as above.
+- Questions to the user (scaffold approval, output routing, venue and page budget) are asked in the chat; wait for the answer before going on.
+- The optional CFP page check in Phase 2h uses `curl -sL <url>` when there is no web tool, and stays a silent no-op when it fails.
+- The R2 reviewer in Phase 5 is a persona taken on in the same conversation, so it needs no subagent.
+- Review-only mode keeps its rules unchanged: findings and proposed revisions only, no edits to paper sources.
+
 ## Core Constraint: Grounding
 
 **The draft may only contain content traceable to the SOURCE MAP built in Phase 1.**
@@ -229,7 +239,7 @@ If the target venue isn't in this table, or the user isn't certain of the curren
 **Best-effort live CFP check.** For venues with a known, stable CFP/guidelines URL pattern (IEEE VIS: `https://ieeevis.org/year/<year>/info/call-participation/...`; EuroVis: `https://eurovis.org.uk/author-guidelines/`), you may verify the static table against the venue's current page instead of relying on the table alone:
 
 1. Ask which submission year/cycle the user is targeting if not already stated — don't assume the current calendar year is the submission year; venue cycles often run ahead (e.g. a 2026-dated CFP can govern work submitted in late 2025 or early 2026).
-2. `WebFetch` the relevant page once per venue selection — don't re-fetch on every subsequent scaffold question.
+2. Fetch the relevant page once per venue selection, with your agent's web tool or, where there is none (as in Pi), `curl -sL <url>` through the shell — don't re-fetch on every subsequent scaffold question.
 3. If a page limit is found, show the user both figures: the static table value and the fetched value, with a quoted snippet and the source URL, and ask which to record as `page_budget`. If they match, say so briefly and proceed with the static value without forcing a redundant confirmation.
 4. Treat any fetch failure, timeout, or "no clear page-limit statement found" as a silent no-op — fall back to the static table and the existing "ask the user to paste the CFP line" prompt. Never block Phase 2h on a failed fetch, and never present a failed or ambiguous fetch as if it confirmed anything.
 5. For venues not in the static table, skip the fetch entirely — don't guess a URL for an unknown venue.

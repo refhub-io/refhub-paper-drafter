@@ -89,6 +89,18 @@ manifest: `.codex-plugin/plugin.json` — instructions: `AGENTS.md`
 
 ---
 
+### pi
+
+```bash
+pi install git:github.com/refhub-io/refhub-paper-drafter
+```
+
+add `-l` to install it for the current project only. invoke with `/refhub-paper-drafter <what to draft or review>`, or `/skill:refhub-paper-drafter`. with [`refhub-skill`](https://github.com/refhub-io/refhub-skill) installed too, `/refhub draft …` hands paper requests to this skill.
+
+manifest: `package.json` (pi package, from git, no npm needed)
+
+---
+
 ### copilot cli / gemini cli
 
 ```bash
