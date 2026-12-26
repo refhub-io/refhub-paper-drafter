@@ -153,7 +153,7 @@ refhub export --vault <vaultId> --format json
 refhub export --vault <vaultId> --format bibtex
 ```
 
-there is no `refhub synthesis` command requirement. synthesis is produced by the agent from local notes, item search results, and optional vault exports, and every synthesized claim must cite source_map entries.
+the agent writes any synthesis itself, from local notes, item search results, and optional vault exports, and every synthesized claim cites source_map entries.
 
 source_map entries include citation key, locator, evidence role/type/strength, and manuscript-use fields. final output includes an auditable claim-to-source matrix.
 

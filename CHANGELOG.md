@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this
 project uses [Semantic Versioning](https://semver.org/). History prior to
 1.3.0 was not tracked in this file.
 
+## [3.1.2] - 2026-12-26
+
+### Changed
+- README, `AGENTS.md`, `CLAUDE.md` and `SKILL.md` say who writes a synthesis (the agent, from local notes, item search results or vault exports, citing the source map) instead of that there's no `refhub synthesis` command. The note was added when an early version told agents to run a `refhub-cli synthesis` command that never existed; stating the negative only confused.
+
 ## [3.1.1] - 2026-12-25
 
 ### Changed

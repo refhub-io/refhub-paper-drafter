@@ -118,7 +118,7 @@ The workflow is the same in [Pi](https://pi.dev) as in any other agent, for a fu
 - Optionally export source material with `refhub export --vault <vaultId> --format json` for auditable item metadata, notes, abstracts, and relations
 - Optionally export BibTeX with `refhub export --vault <vaultId> --format bibtex` before LaTeX output
 
-There is no required `refhub synthesis` command in this workflow. Any synthesis is agent-produced from local notes plus `items search` or exported vault data, and must cite SOURCE MAP entries just like drafted prose.
+The agent writes any synthesis itself, from local notes plus `items search` or exported vault data, and cites SOURCE MAP entries just like drafted prose.
 
 **Build the RELATION MAP** — read the `relations` field already present in the vault export/read response fetched above (no new API call). One entry per relation:
 
