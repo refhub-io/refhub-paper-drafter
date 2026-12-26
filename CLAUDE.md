@@ -17,4 +17,4 @@ refhub items search --vault <vaultId> --tag <tagId>
 refhub export --vault <vaultId> --format json
 ```
 
-Do not call a `refhub synthesis` command. Any synthesis should be produced by the agent from collected local notes and RefHub item/export data, with claim-level SOURCE MAP provenance.
+Write any synthesis yourself, from collected local notes and RefHub item/export data, with claim-level SOURCE MAP provenance.
