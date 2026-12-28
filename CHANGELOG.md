@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this
 project uses [Semantic Versioning](https://semver.org/). History prior to
 1.3.0 was not tracked in this file.
 
+## [3.1.3] - 2026-12-28
+
+### Changed
+- **Installing the CLI notes its Node version**: `@refhub/cli` 4.0 needs Node 22.12 or newer; on Node 18 or 20, `npm install -g @refhub/cli@3` installs the last 3.x. In `SKILL.md` and `AGENTS.md` (the same setup step, kept in step).
+
 ## [3.1.2] - 2026-12-26
 
 ### Changed

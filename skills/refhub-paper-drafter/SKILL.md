@@ -48,7 +48,7 @@ Exit codes: `0` success · `1` API error · `2` bad arguments · `3` auth error 
 > The RefHub CLI isn't installed. It's the recommended way to run RefHub read operations — it handles auth, consistent output, and error formatting for you. Want me to set it up now?
 >
 > ```sh
-> npm install -g @refhub/cli
+> npm install -g @refhub/cli          # needs Node 22.12+; on Node 18 or 20: npm install -g @refhub/cli@3
 > export REFHUB_API_KEY=rhk_<publicId>_<secret>   # get one from the RefHub web UI if you don't have one yet
 > ```
 >
